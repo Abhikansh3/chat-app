@@ -1,0 +1,323 @@
+{
+  "config": {
+    "N": 1000,
+    "workers": 5,
+    "usersPerWorker": 200,
+    "connectConcPerWorker": 10,
+    "durationSec": 60,
+    "ratePerPair": 1
+  },
+  "timings": {
+    "connectSecWallClockAllWorkers": 6.328220541000002,
+    "settleSecWallClock": 2.024175332999992
+  },
+  "connections": {
+    "attempted": 1000,
+    "failed": 181,
+    "errors": {
+      "xhr poll error": 143,
+      "xhr post error": 38
+    },
+    "lastOnlineListSizePerWorker": [
+      339,
+      798,
+      339,
+      339,
+      798
+    ]
+  },
+  "messages": {
+    "sent": 21840,
+    "delivered": 21360,
+    "lost": 480,
+    "unknownOrDuplicate": {
+      "unknown": 0,
+      "duplicate": 0
+    },
+    "offeredMsgPerSec": 364
+  },
+  "http": {
+    "sent": 21840,
+    "httpOk": 21840,
+    "networkErrors": 0,
+    "httpNon2xx": 0,
+    "appErrors": 0,
+    "errorSamples": {},
+    "postRoundTripMs": {
+      "count": 21840,
+      "p50": 1.44,
+      "p95": 2.92,
+      "p99": 15.16,
+      "max": 100.9,
+      "mean": 1.96
+    }
+  },
+  "deliveryLatencyMs": {
+    "count": 21360,
+    "p50": 1.24,
+    "p95": 2.6,
+    "p99": 14.75,
+    "max": 100.57,
+    "mean": 1.76
+  },
+  "socketDisconnectsDuringRun": {
+    "transport error": 164,
+    "parse error": 12
+  },
+  "perWorker": [
+    {
+      "worker": 0,
+      "eventLoopLagMs": {
+        "p99": 12.9,
+        "max": 85.07
+      },
+      "cpuByPhase": {
+        "signup": {
+          "samples": 65,
+          "peakCpuPct": 4.9,
+          "meanCpuPct": 0.5,
+          "peakRssMB": 74.3
+        },
+        "connect": {
+          "samples": 7,
+          "peakCpuPct": 65.9,
+          "meanCpuPct": 49.3,
+          "peakRssMB": 133.7
+        },
+        "settle": {
+          "samples": 2,
+          "peakCpuPct": 8.8,
+          "meanCpuPct": 4.4,
+          "peakRssMB": 110.6
+        },
+        "messages": {
+          "samples": 60,
+          "peakCpuPct": 23.9,
+          "meanCpuPct": 7.5,
+          "peakRssMB": 113.6
+        },
+        "drain": {
+          "samples": 15,
+          "peakCpuPct": 78.1,
+          "meanCpuPct": 13.6,
+          "peakRssMB": 150.8
+        }
+      },
+      "disconnects": {
+        "transport error": 59,
+        "parse error": 5
+      }
+    },
+    {
+      "worker": 1,
+      "eventLoopLagMs": {
+        "p99": 11.85,
+        "max": 29.67
+      },
+      "cpuByPhase": {
+        "signup": {
+          "samples": 65,
+          "peakCpuPct": 5.9,
+          "meanCpuPct": 0.5,
+          "peakRssMB": 74.5
+        },
+        "connect": {
+          "samples": 7,
+          "peakCpuPct": 65.2,
+          "meanCpuPct": 49.2,
+          "peakRssMB": 123.3
+        },
+        "settle": {
+          "samples": 2,
+          "peakCpuPct": 10.8,
+          "meanCpuPct": 5.4,
+          "peakRssMB": 97.3
+        },
+        "messages": {
+          "samples": 60,
+          "peakCpuPct": 31.9,
+          "meanCpuPct": 7.6,
+          "peakRssMB": 99.8
+        }
+      },
+      "disconnects": {
+        "transport error": 2
+      }
+    },
+    {
+      "worker": 2,
+      "eventLoopLagMs": {
+        "p99": 13.71,
+        "max": 80.94
+      },
+      "cpuByPhase": {
+        "signup": {
+          "samples": 65,
+          "peakCpuPct": 4.9,
+          "meanCpuPct": 0.5,
+          "peakRssMB": 74.4
+        },
+        "connect": {
+          "samples": 7,
+          "peakCpuPct": 64.2,
+          "meanCpuPct": 48.1,
+          "peakRssMB": 158.3
+        },
+        "settle": {
+          "samples": 2,
+          "peakCpuPct": 10.7,
+          "meanCpuPct": 5.3,
+          "peakRssMB": 114.3
+        },
+        "messages": {
+          "samples": 60,
+          "peakCpuPct": 23.9,
+          "meanCpuPct": 7.7,
+          "peakRssMB": 122.1
+        },
+        "drain": {
+          "samples": 15,
+          "peakCpuPct": 104.1,
+          "meanCpuPct": 15.9,
+          "peakRssMB": 162.1
+        }
+      },
+      "disconnects": {
+        "transport error": 48,
+        "parse error": 3
+      }
+    },
+    {
+      "worker": 3,
+      "eventLoopLagMs": {
+        "p99": 13.14,
+        "max": 140.12
+      },
+      "cpuByPhase": {
+        "signup": {
+          "samples": 65,
+          "peakCpuPct": 4.9,
+          "meanCpuPct": 0.5,
+          "peakRssMB": 74.1
+        },
+        "connect": {
+          "samples": 7,
+          "peakCpuPct": 68,
+          "meanCpuPct": 52,
+          "peakRssMB": 135.2
+        },
+        "settle": {
+          "samples": 2,
+          "peakCpuPct": 9.4,
+          "meanCpuPct": 4.7,
+          "peakRssMB": 125.8
+        },
+        "messages": {
+          "samples": 60,
+          "peakCpuPct": 27.9,
+          "meanCpuPct": 7.8,
+          "peakRssMB": 121.2
+        },
+        "drain": {
+          "samples": 14,
+          "peakCpuPct": 93.2,
+          "meanCpuPct": 15,
+          "peakRssMB": 159.3
+        }
+      },
+      "disconnects": {
+        "transport error": 52,
+        "parse error": 4
+      }
+    },
+    {
+      "worker": 4,
+      "eventLoopLagMs": {
+        "p99": 11.81,
+        "max": 37.52
+      },
+      "cpuByPhase": {
+        "signup": {
+          "samples": 65,
+          "peakCpuPct": 5.9,
+          "meanCpuPct": 0.5,
+          "peakRssMB": 76.1
+        },
+        "connect": {
+          "samples": 6,
+          "peakCpuPct": 64.7,
+          "meanCpuPct": 47.9,
+          "peakRssMB": 123.6
+        },
+        "settle": {
+          "samples": 2,
+          "peakCpuPct": 60.1,
+          "meanCpuPct": 31.5,
+          "peakRssMB": 145.6
+        },
+        "messages": {
+          "samples": 61,
+          "peakCpuPct": 21.8,
+          "meanCpuPct": 7.2,
+          "peakRssMB": 142.2
+        }
+      },
+      "disconnects": {
+        "transport error": 3
+      }
+    }
+  ],
+  "server": {
+    "signup": {
+      "samples": 66,
+      "peakCpuPct": 103.5,
+      "meanCpuPct": 99.8,
+      "peakRssMB": 105.1
+    },
+    "connect": {
+      "samples": 6,
+      "peakCpuPct": 88.5,
+      "meanCpuPct": 79.7,
+      "peakRssMB": 111.2
+    },
+    "settle": {
+      "samples": 2,
+      "peakCpuPct": 30.3,
+      "meanCpuPct": 15.2,
+      "peakRssMB": 106.2
+    },
+    "messages": {
+      "samples": 76,
+      "peakCpuPct": 101.9,
+      "meanCpuPct": 30,
+      "peakRssMB": 175.1
+    }
+  },
+  "mongod": {
+    "signup": {
+      "samples": 66,
+      "peakCpuPct": 2,
+      "meanCpuPct": 0.7,
+      "peakRssMB": 48.5
+    },
+    "connect": {
+      "samples": 6,
+      "peakCpuPct": 1,
+      "meanCpuPct": 0.7,
+      "peakRssMB": 34.5
+    },
+    "settle": {
+      "samples": 2,
+      "peakCpuPct": 2,
+      "meanCpuPct": 1,
+      "peakRssMB": 31.2
+    },
+    "messages": {
+      "samples": 76,
+      "peakCpuPct": 7.9,
+      "meanCpuPct": 5.4,
+      "peakRssMB": 48.5
+    }
+  },
+  "note": "In multi mode the server/mongod 'messages' phase includes the drain wait; phase 'connect' spans the first release to all workers having finished connecting."
+}
