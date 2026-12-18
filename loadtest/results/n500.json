@@ -1,0 +1,153 @@
+{
+  "config": {
+    "N": 500,
+    "pairs": 250,
+    "durationSec": 60,
+    "ratePerPair": 1,
+    "connectConc": 50,
+    "drainSec": 15,
+    "runId": "mxtcczct"
+  },
+  "timings": {
+    "signupSec": 33.29160041699999,
+    "connectSec": 3.293362667000001,
+    "settleSec": 2.2634049579999993,
+    "sendWindowSec": 59.996118791
+  },
+  "connections": {
+    "attempted": 500,
+    "failed": 0,
+    "errors": {},
+    "lastOnlineListSize": 500
+  },
+  "messages": {
+    "sent": 15000,
+    "delivered": 15000,
+    "lost": 0,
+    "unknownOrDuplicate": {
+      "unknown": 0,
+      "duplicate": 0
+    },
+    "offeredMsgPerSec": 250,
+    "achievedSendRate": 250.0161727503304
+  },
+  "http": {
+    "sent": 15000,
+    "httpOk": 15000,
+    "networkErrors": 0,
+    "httpNon2xx": 0,
+    "appErrors": 0,
+    "errorSamples": {},
+    "postRoundTripMs": {
+      "count": 15000,
+      "p50": 1.47,
+      "p95": 3.48,
+      "p99": 6.95,
+      "max": 50.24,
+      "mean": 1.83
+    }
+  },
+  "deliveryLatencyMs": {
+    "count": 15000,
+    "p50": 1.31,
+    "p95": 3.22,
+    "p99": 6.68,
+    "max": 50.15,
+    "mean": 1.66
+  },
+  "socketDisconnectsDuringRun": {},
+  "loadGeneratorEventLoopLagMs": {
+    "p99": 12.6,
+    "max": 50.66
+  },
+  "server": {
+    "signup": {
+      "samples": 33,
+      "peakCpuPct": 104.4,
+      "meanCpuPct": 99.7,
+      "peakRssMB": 109.4
+    },
+    "connect": {
+      "samples": 2,
+      "peakCpuPct": 46.6,
+      "meanCpuPct": 42.7,
+      "peakRssMB": 96.5
+    },
+    "settle": {
+      "samples": 3,
+      "peakCpuPct": 39.9,
+      "meanCpuPct": 13.6,
+      "peakRssMB": 119.5
+    },
+    "messages": {
+      "samples": 60,
+      "peakCpuPct": 51.6,
+      "meanCpuPct": 31.3,
+      "peakRssMB": 105
+    }
+  },
+  "mongod": {
+    "signup": {
+      "samples": 33,
+      "peakCpuPct": 2,
+      "meanCpuPct": 0.7,
+      "peakRssMB": 49.1
+    },
+    "connect": {
+      "samples": 2,
+      "peakCpuPct": 0.9,
+      "meanCpuPct": 0.4,
+      "peakRssMB": 31.2
+    },
+    "settle": {
+      "samples": 3,
+      "peakCpuPct": 0.9,
+      "meanCpuPct": 0.3,
+      "peakRssMB": 32.7
+    },
+    "messages": {
+      "samples": 60,
+      "peakCpuPct": 7.9,
+      "meanCpuPct": 6.7,
+      "peakRssMB": 41.1
+    },
+    "drain": {
+      "samples": 1,
+      "peakCpuPct": 1,
+      "meanCpuPct": 1,
+      "peakRssMB": 36.9
+    }
+  },
+  "loadGenerator": {
+    "signup": {
+      "samples": 33,
+      "peakCpuPct": 5.9,
+      "meanCpuPct": 1.6,
+      "peakRssMB": 81.1
+    },
+    "connect": {
+      "samples": 2,
+      "peakCpuPct": 91.2,
+      "meanCpuPct": 78.6,
+      "peakRssMB": 193.7
+    },
+    "settle": {
+      "samples": 3,
+      "peakCpuPct": 103.2,
+      "meanCpuPct": 37.6,
+      "peakRssMB": 214
+    },
+    "messages": {
+      "samples": 60,
+      "peakCpuPct": 24.6,
+      "meanCpuPct": 15.8,
+      "peakRssMB": 166.4
+    },
+    "drain": {
+      "samples": 2,
+      "peakCpuPct": 6,
+      "meanCpuPct": 3.5,
+      "peakRssMB": 88
+    }
+  }
+}

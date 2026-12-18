@@ -1,0 +1,168 @@
+{
+  "config": {
+    "N": 1000,
+    "pairs": 486,
+    "durationSec": 60,
+    "ratePerPair": 1,
+    "connectConc": 50,
+    "drainSec": 15,
+    "runId": "mxtcjg16"
+  },
+  "timings": {
+    "signupSec": 74.376786791,
+    "connectSec": 26.071844832999997,
+    "settleSec": 3.0145372919999938,
+    "sendWindowSec": 59.99797270899998
+  },
+  "connections": {
+    "attempted": 1000,
+    "failed": 23,
+    "errors": {
+      "xhr poll error": 22,
+      "xhr post error": 1
+    },
+    "lastOnlineListSize": 390
+  },
+  "messages": {
+    "sent": 29160,
+    "delivered": 11700,
+    "lost": 17460,
+    "unknownOrDuplicate": {
+      "unknown": 0,
+      "duplicate": 0
+    },
+    "offeredMsgPerSec": 486,
+    "achievedSendRate": 486.01642161195656
+  },
+  "http": {
+    "sent": 29160,
+    "httpOk": 29159,
+    "networkErrors": 0,
+    "httpNon2xx": 0,
+    "appErrors": 1,
+    "errorSamples": {
+      "Connection to 127.0.0.1:27018 interrupted due to server monitor timeout": 1
+    },
+    "postRoundTripMs": {
+      "count": 29160,
+      "p50": 1.14,
+      "p95": 27.32,
+      "p99": 574.2,
+      "max": 934.48,
+      "mean": 17.39
+    }
+  },
+  "deliveryLatencyMs": {
+    "count": 11700,
+    "p50": 1.09,
+    "p95": 13.27,
+    "p99": 660.74,
+    "max": 851.61,
+    "mean": 16.34
+  },
+  "socketDisconnectsDuringRun": {
+    "transport close": 553,
+    "transport error": 29,
+    "ping timeout": 5
+  },
+  "loadGeneratorEventLoopLagMs": {
+    "p99": 16.76,
+    "max": 178.13
+  },
+  "server": {
+    "signup": {
+      "samples": 73,
+      "peakCpuPct": 103.2,
+      "meanCpuPct": 94.4,
+      "peakRssMB": 108.7
+    },
+    "connect": {
+      "samples": 24,
+      "peakCpuPct": 105.4,
+      "meanCpuPct": 85.1,
+      "peakRssMB": 143.8
+    },
+    "settle": {
+      "samples": 3,
+      "peakCpuPct": 17.7,
+      "meanCpuPct": 6.2,
+      "peakRssMB": 142.4
+    },
+    "messages": {
+      "samples": 59,
+      "peakCpuPct": 78.2,
+      "meanCpuPct": 40.9,
+      "peakRssMB": 161
+    },
+    "drain": {
+      "samples": 15,
+      "peakCpuPct": 36.6,
+      "meanCpuPct": 3.1,
+      "peakRssMB": 94.2
+    }
+  },
+  "mongod": {
+    "signup": {
+      "samples": 73,
+      "peakCpuPct": 2,
+      "meanCpuPct": 0.8,
+      "peakRssMB": 46
+    },
+    "connect": {
+      "samples": 24,
+      "peakCpuPct": 1,
+      "meanCpuPct": 0.3,
+      "peakRssMB": 32.7
+    },
+    "settle": {
+      "samples": 3,
+      "peakCpuPct": 1,
+      "meanCpuPct": 0.3,
+      "peakRssMB": 28.3
+    },
+    "messages": {
+      "samples": 59,
+      "peakCpuPct": 16.9,
+      "meanCpuPct": 9.3,
+      "peakRssMB": 49.3
+    },
+    "drain": {
+      "samples": 16,
+      "peakCpuPct": 8.9,
+      "meanCpuPct": 1.5,
+      "peakRssMB": 44.5
+    }
+  },
+  "loadGenerator": {
+    "signup": {
+      "samples": 73,
+      "peakCpuPct": 6.8,
+      "meanCpuPct": 1.5,
+      "peakRssMB": 78.8
+    },
+    "connect": {
+      "samples": 24,
+      "peakCpuPct": 101,
+      "meanCpuPct": 24.5,
+      "peakRssMB": 218.4
+    },
+    "settle": {
+      "samples": 3,
+      "peakCpuPct": 73.7,
+      "meanCpuPct": 26.5,
+      "peakRssMB": 223.3
+    },
+    "messages": {
+      "samples": 59,
+      "peakCpuPct": 50.4,
+      "meanCpuPct": 20.9,
+      "peakRssMB": 216
+    },
+    "drain": {
+      "samples": 16,
+      "peakCpuPct": 16.7,
+      "meanCpuPct": 5.2,
+      "peakRssMB": 150.7
+    }
+  }
+}

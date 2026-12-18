@@ -1,0 +1,129 @@
+{
+  "config": {
+    "N": 500,
+    "pairs": 250,
+    "durationSec": 60,
+    "ratePerPair": 1,
+    "connectConc": 50,
+    "drainSec": 15,
+    "runId": "mxtfjbnb"
+  },
+  "timings": {
+    "signupSec": 32.349166416,
+    "connectSec": 0.39809883300000004,
+    "settleSec": 2.277187082999997,
+    "sendWindowSec": 59.99519875
+  },
+  "connections": {
+    "attempted": 500,
+    "failed": 0,
+    "errors": {},
+    "lastOnlineListSize": 500
+  },
+  "messages": {
+    "sent": 15000,
+    "delivered": 15000,
+    "lost": 0,
+    "unknownOrDuplicate": {
+      "unknown": 0,
+      "duplicate": 0
+    },
+    "offeredMsgPerSec": 250,
+    "achievedSendRate": 250.0200068092949
+  },
+  "http": {
+    "sent": 15000,
+    "httpOk": 15000,
+    "networkErrors": 0,
+    "httpNon2xx": 0,
+    "appErrors": 0,
+    "errorSamples": {},
+    "postRoundTripMs": {
+      "count": 15000,
+      "p50": 1.58,
+      "p95": 3.16,
+      "p99": 7.75,
+      "max": 125.67,
+      "mean": 1.97
+    }
+  },
+  "deliveryLatencyMs": {
+    "count": 15000,
+    "p50": 1.42,
+    "p95": 2.89,
+    "p99": 7.34,
+    "max": 125.46,
+    "mean": 1.79
+  },
+  "socketDisconnectsDuringRun": {},
+  "loadGeneratorEventLoopLagMs": {
+    "p99": 12.04,
+    "max": 126.16
+  },
+  "server": {
+    "signup": {
+      "samples": 32,
+      "peakCpuPct": 103.6,
+      "meanCpuPct": 99.8,
+      "peakRssMB": 102.5
+    },
+    "settle": {
+      "samples": 2,
+      "peakCpuPct": 52.7,
+      "meanCpuPct": 26.4,
+      "peakRssMB": 93.6
+    },
+    "messages": {
+      "samples": 60,
+      "peakCpuPct": 49.6,
+      "meanCpuPct": 32.6,
+      "peakRssMB": 105.4
+    }
+  },
+  "mongod": {
+    "signup": {
+      "samples": 32,
+      "peakCpuPct": 2.9,
+      "meanCpuPct": 0.6,
+      "peakRssMB": 41.4
+    },
+    "settle": {
+      "samples": 2,
+      "peakCpuPct": 1,
+      "meanCpuPct": 0.5,
+      "peakRssMB": 34.4
+    },
+    "messages": {
+      "samples": 60,
+      "peakCpuPct": 8.9,
+      "meanCpuPct": 7,
+      "peakRssMB": 43.2
+    }
+  },
+  "loadGenerator": {
+    "signup": {
+      "samples": 32,
+      "peakCpuPct": 7.7,
+      "meanCpuPct": 1.5,
+      "peakRssMB": 75.7
+    },
+    "settle": {
+      "samples": 2,
+      "peakCpuPct": 62.3,
+      "meanCpuPct": 32.1,
+      "peakRssMB": 116
+    },
+    "messages": {
+      "samples": 60,
+      "peakCpuPct": 27.8,
+      "meanCpuPct": 16.8,
+      "peakRssMB": 134.7
+    },
+    "drain": {
+      "samples": 1,
+      "peakCpuPct": 11.9,
+      "meanCpuPct": 11.9,
+      "peakRssMB": 88
+    }
+  }
+}

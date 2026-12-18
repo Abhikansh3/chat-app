@@ -19,6 +19,22 @@ export const io = new Server(server, {
 // Store online users
 export const userSocketMap = {}; // { userId: socketId }
 
+// Sends the full online-user list to every client, but coalesces bursts: the first connect or
+// disconnect starts a short timer and everything that happens before it fires is covered by one
+// broadcast. Previously each connect/disconnect emitted immediately, so N users joining cost N
+// broadcasts of an O(N) list to N sockets (O(N^2) work on the server's single thread). The payload
+// the client receives is unchanged (the full list); presence updates are delayed by at most
+// ONLINE_BROADCAST_DELAY_MS.
+const ONLINE_BROADCAST_DELAY_MS = 100;
+let onlineBroadcastTimer = null;
+function broadcastOnlineUsers(){
+    if(onlineBroadcastTimer) return;
+    onlineBroadcastTimer = setTimeout(()=>{
+        onlineBroadcastTimer = null;
+        io.emit("getOnlineUsers", Object.keys(userSocketMap));
+    }, ONLINE_BROADCAST_DELAY_MS);
+}
+
 // Socket.io connection handler
 io.on("connection", (socket)=>{
     const userId = socket.handshake.query.userId;
@@ -26,13 +42,13 @@ io.on("connection", (socket)=>{
 
     if(userId) userSocketMap[userId] = socket.id;
     
-    // Emit online users to all connected clients
-    io.emit("getOnlineUsers", Object.keys(userSocketMap));
+    // Tell all clients who is online (coalesced, see broadcastOnlineUsers)
+    broadcastOnlineUsers();
 
     socket.on("disconnect", ()=>{
         console.log("User Disconnected", userId);
         delete userSocketMap[userId];
-        io.emit("getOnlineUsers", Object.keys(userSocketMap))
+        broadcastOnlineUsers();
     })
 })
 
